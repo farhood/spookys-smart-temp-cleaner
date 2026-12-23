@@ -4,7 +4,7 @@
 
 Created by [Farhood Jafary](https://github.com/farhood).
 
-## Features
+## ✨Features
 
 - Interactive PowerShell console menu.
 - Standard cleanup for files older than 7 days.
@@ -16,29 +16,35 @@ Created by [Farhood Jafary](https://github.com/farhood).
 - One-click launcher using a BAT file.
 - Skips inaccessible or currently locked files.
 
-## Requirements
+## 💻Requirements
 
 - Windows 10 or Windows 11.
 - Windows PowerShell 5.1 or later.
 
-## How to Use
+## 🚀How to Use
 
-1. Download or clone this repository.
-2. Keep `SpookysSmartTempCleaner.ps1` and `Run-SpookysCleaner.bat` in the same folder.
-3. Double-click `Run-SpookysCleaner.bat`.
-4. Follow the on-screen menu.
+1) Download or clone this repository.
+2) Keep SpookysSmartTempCleaner.ps1 and Run-SpookysCleaner.bat in the same folder.
+3) Double-click Run-SpookysCleaner.bat.
+4) Follow the on-screen menu.
 
-## Safety
+## 🛡️Safety Notes
 
-The cleaner does not forcibly terminate running applications, take ownership of protected files, or attempt to delete locked files.
+The cleaner attempts to skip files that are inaccessible or currently in use.
 
-Review the preview and cleanup report before relying on the results. Use at your own risk.
+* Review the preview before cleanup.
+* Check the generated report after cleanup.
+* No warranty is provided. Use at your own risk.
 
-## Author
+## 👨‍💻Author
 
 **Farhood Jafary**
 
 GitHub: [@farhood](https://github.com/farhood)
+
+📜 License
+
+This project is licensed under the MIT License. See the LICENSE file for details.
 
 ---
 
